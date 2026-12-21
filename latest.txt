@@ -1,2 +1,0 @@
-1.7.1
-https://raw.githubusercontent.com/robot-firmware/robotech-innovator-chatbot/main/firmware.bin
